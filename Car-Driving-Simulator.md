@@ -1,5 +1,5 @@
-Goal:
+# Goal:
+The goal
+# Background:
 
-Background:
-
-Design Idea:
+# Design Idea:
